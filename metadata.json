@@ -1,0 +1,5 @@
+{
+  "name": "AI LinkedIn Photo Generator - NanoBanana/GeminiCopy of AI LinkedIn Photo Generator",
+  "description": "Professional AI-powered LinkedIn photo generator using NanoBanana/Gemini. Upload an image and generate both LinkedIn profile and cover photos with customizable backgrounds (Modern Office, Outdoor Blurred, Solid Gray, Studio Backdrop, Bookshelf/Library) and styles (Photorealistic, Professional, Corporate, Dramatic Lighting, Soft Focus). Built with React, TypeScript, and Gemini API integration for Hostinger deployment.Upload an image and use AI to generate professional LinkedIn profile and cover photos with various backgrounds and styles.",
+  "requestFramePermissions": []
+}
